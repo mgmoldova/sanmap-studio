@@ -71,7 +71,7 @@ SanMap Studio не изменяет выбранную установку GTA.
 
 ## Разработка
 
-Нужны Node.js 20+ и pnpm 11.8.0.
+Нужны Node.js 22.13+ и pnpm 11.8.0.
 
 ```powershell
 git clone https://github.com/mgmoldova/sanmap-studio.git

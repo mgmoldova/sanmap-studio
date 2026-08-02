@@ -23,7 +23,7 @@
   ],
   "packageManager": "pnpm@11.8.0",
   "engines": {
-    "node": ">=20"
+    "node": ">=22.13.0"
   },
   "main": "out/main/index.js",
   "scripts": {

@@ -73,7 +73,7 @@ See the [user guide](USER_GUIDE.md) for the complete workflow and controls.
 
 ## Development
 
-Prerequisites: Node.js 20 or newer and pnpm 11.8.0.
+Prerequisites: Node.js 22.13 or newer and pnpm 11.8.0.
 
 ```powershell
 git clone https://github.com/mgmoldova/sanmap-studio.git

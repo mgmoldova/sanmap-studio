@@ -11,7 +11,7 @@ Thank you for helping improve SanMap Studio.
 
 ## Development setup
 
-Use Windows 10/11, Node.js 20 or newer, and pnpm 11.8.0.
+Use Windows 10/11, Node.js 22.13 or newer, and pnpm 11.8.0.
 
 ```powershell
 corepack enable
