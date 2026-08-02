@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noFallthroughCasesInSwitch": true,
+    "baseUrl": ".",
+    "paths": {
+      "@sanmap/shared": ["packages/shared/src/index.ts"],
+      "@sanmap/shared/*": ["packages/shared/src/*"],
+      "@sanmap/gta-assets": ["packages/gta-assets/src/index.ts"],
+      "@sanmap/gta-assets/*": ["packages/gta-assets/src/*"],
+      "@sanmap/samp-map": ["packages/samp-map/src/index.ts"],
+      "@sanmap/samp-map/*": ["packages/samp-map/src/*"],
+      "@renderer/*": ["src/renderer/src/*"]
+    }
+  },
+  "include": [
+    "src/**/*",
+    "packages/**/*",
+    "electron.vite.config.ts",
+    "vitest.config.ts"
+  ]
+}

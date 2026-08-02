@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build and packaging output
+out/
+dist/
+coverage/
+.vite/
+.electron-vite/
+*.tsbuildinfo
+
+# Generated analysis and local agent state
+graphify-out/
+.gemini/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local GTA installations and extracted proprietary assets
+gta-data/
+game-assets/
+local-gta/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini

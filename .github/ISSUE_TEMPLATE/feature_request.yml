@@ -1,0 +1,30 @@
+name: Feature request
+description: Suggest an improvement for SanMap Studio
+title: '[Feature]: '
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or workflow
+      description: What mapping workflow is difficult today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Explain the desired user-visible result.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: legal
+    attributes:
+      label: Asset policy
+      options:
+        - label: This request does not require bundling proprietary GTA assets.
+          required: true

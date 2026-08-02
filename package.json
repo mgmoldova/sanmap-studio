@@ -1,0 +1,71 @@
+{
+  "name": "sanmap-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Visual 3D map editor and retexturing suite for GTA San Andreas and SA-MP",
+  "author": "mgmoldova",
+  "license": "MIT",
+  "homepage": "https://github.com/mgmoldova/sanmap-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mgmoldova/sanmap-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mgmoldova/sanmap-studio/issues"
+  },
+  "keywords": [
+    "gta-san-andreas",
+    "samp",
+    "map-editor",
+    "pawn",
+    "electron",
+    "threejs"
+  ],
+  "packageManager": "pnpm@11.8.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "tsc --noEmit && electron-vite build",
+    "build:win": "pnpm run build && electron-builder --config electron-builder.yml --win",
+    "preview": "electron-vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "agent:check": "vitest run scripts/agent/",
+    "agent:check-invariants": "vitest run scripts/agent/check-invariants.test.ts",
+    "agent:audit-ipc": "vitest run scripts/agent/audit-ipc.test.ts",
+    "agent:verify-pawn": "vitest run scripts/agent/verify-pawn.test.ts",
+    "lint": "eslint \"{src,packages,scripts}/**/*.{ts,tsx}\"",
+    "format": "prettier --write \"{src,packages}/**/*.{ts,tsx,css,json,md}\""
+  },
+  "dependencies": {
+    "lucide-react": "^0.444.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.168.0",
+    "zod": "^3.23.8",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/three": "^0.168.0",
+    "@typescript-eslint/eslint-plugin": "^7.16.0",
+    "@typescript-eslint/parser": "^7.16.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "electron": "^31.2.0",
+    "electron-builder": "^24.13.3",
+    "electron-vite": "^2.3.0",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react": "^7.34.3",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "prettier": "^3.3.2",
+    "typescript": "^5.5.4",
+    "vite": "^5.3.3",
+    "vitest": "^2.1.0"
+  }
+}
