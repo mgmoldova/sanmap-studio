@@ -31,8 +31,8 @@ SanMap Studio — автономный Windows-редактор для созд�
 
 Установщик и portable-сборка доступны в [последнем GitHub Release](https://github.com/mgmoldova/sanmap-studio/releases/latest):
 
-- `SanMap Studio Setup 0.1.0.exe` — установщик Windows.
-- `SanMap Studio 0.1.0.exe` — portable-приложение.
+- `SanMap.Studio.Setup.0.1.0.exe` — установщик Windows.
+- `SanMap.Studio.0.1.0.exe` — portable-приложение.
 - `SHA256SUMS.txt` — контрольные суммы обоих файлов.
 
 Бинарники v0.1.0 не подписаны сертификатом. Windows SmartScreen может показать предупреждение «Неизвестный издатель»; перед запуском сверяйте SHA-256.

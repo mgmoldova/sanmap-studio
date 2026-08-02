@@ -31,8 +31,8 @@ SanMap Studio is a standalone Windows desktop editor for building SA-MP maps wit
 
 Download the installer or portable build from the [latest GitHub Release](https://github.com/mgmoldova/sanmap-studio/releases/latest):
 
-- `SanMap Studio Setup 0.1.0.exe` — Windows installer.
-- `SanMap Studio 0.1.0.exe` — portable executable.
+- `SanMap.Studio.Setup.0.1.0.exe` — Windows installer.
+- `SanMap.Studio.0.1.0.exe` — portable executable.
 - `SHA256SUMS.txt` — checksums for both binaries.
 
 The v0.1.0 binaries are not code-signed. Windows SmartScreen may show an “Unknown publisher” warning; verify the SHA-256 checksum before running the application.

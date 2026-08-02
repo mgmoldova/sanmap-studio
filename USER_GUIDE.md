@@ -6,8 +6,8 @@ This guide covers SanMap Studio v0.1.0 on Windows 10 and 11.
 
 Choose one file from the [latest release](https://github.com/mgmoldova/sanmap-studio/releases/latest):
 
-- `SanMap Studio Setup 0.1.0.exe` installs the application and Start menu shortcuts.
-- `SanMap Studio 0.1.0.exe` runs as a portable application.
+- `SanMap.Studio.Setup.0.1.0.exe` installs the application and Start menu shortcuts.
+- `SanMap.Studio.0.1.0.exe` runs as a portable application.
 
 The v0.1.0 executables are not code-signed. If Windows SmartScreen appears, verify the file against `SHA256SUMS.txt`, choose **More info**, and run it only when the checksum matches.
 
